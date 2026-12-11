@@ -348,7 +348,7 @@
 <tr>
 <td colspan="3">
 </td>
-<td style="text-align:center; vertical-align:middle; background:#9bff99"><span typeof="mw:File"><span><img alt="1 asterisk" src="//upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Asterisks_2_%28vertical%29.svg/20px-Asterisks_2_%28vertical%29.svg.png" decoding="async" width="16" height="15" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Asterisks_2_%28vertical%29.svg/40px-Asterisks_2_%28vertical%29.svg.png 1.5x" data-file-width="106" data-file-height="98"></span></span>
+<td style="text-align:center; vertical-align:middle; background:#9bff99"><span typeof="mw:File"><span><img alt="1 asterisk" src="https://github.com/user-attachments/assets/9f9fa7d0-8c25-42b6-bb17-e83daea78da2" decoding="async" width="16" height="15" class="mw-file-element" srcset="https://github.com/user-attachments/assets/9f9fa7d0-8c25-42b6-bb17-e83daea78da2 1.5x" data-file-width="106" data-file-height="98"></span></span>
 </td>
 <td><span class="nounderlines"><a href="https://ko.wikipedia.org/wiki/%EC%95%85%ED%8B%B0%EB%8A%84" title="악티늄"><span title="Ac, 악티늄" style="background-color: #9bff99; border-top: 2px dashed #6e6e8e; border-bottom: 2px dashed #6e6e8e; display: block; line-height: 1.1em; overflow: hidden; padding: 2px 0; text-align: center; vertical-align: bottom;"><span style="display:block; color:black; font-size:95%; height:2.2em; line-height:1.1em; vertical-align:top;">악티늄</span><span style="color: #000000; display:block;">89</span><span style="display:block; font-size:112%; font-weight:bold;">Ac</span><span style="display:block; color:black; font-size:95%; height:1.1em; line-height:1.1em;">&ZeroWidthSpace;[227]</span></span></a></span>
 </td>
